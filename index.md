@@ -90,5 +90,6 @@ AIの回答は誤りや偏りを含む場合があります。安全に関わる
 
 ## 午後へ
 午前は「生徒が考える授業」、午後は「業務を減らして、時間を戻す」。
-午後のワーク：https://yamashu00.github.io/kagoshima-1225-workshop/
-研修サイト：https://sites.google.com/schoolagent.jp/kagoshima-tech/
+
+- [午後のワーク](https://yamashu00.github.io/kagoshima-1225-workshop/)
+- [研修サイト](https://sites.google.com/schoolagent.jp/kagoshima-tech/)
