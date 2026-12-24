@@ -13,7 +13,6 @@
   overflow-wrap: anywhere;
 }
 
-#studio-reference,
 .studio-practice,
 .studio-practice [id] {
   scroll-margin-top: 6rem;
@@ -352,8 +351,61 @@
 
 .studio-practice .status:not(:empty) { padding: .6rem 1rem; }
 
+#gemini { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#gemini .sample { padding: clamp(1rem, 2.3vw, 1.5rem); }
+#gemini .sample details { margin-bottom: 0; }
+#gemini .guide-note { font-size: .92rem; color: var(--guide-muted); }
+
+#gemini .prompt-box {
+  display: block;
+  width: 100%;
+  text-align: left;
+  margin-top: .7rem;
+}
+
+#gemini .prompt-box-title {
+  display: block;
+  color: var(--guide-accent);
+  margin-bottom: .35rem;
+}
+
+.live-demo {
+  display: grid;
+  grid-template-columns: minmax(0, 34%) minmax(0, 1fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.live-demo ol { list-style: decimal; padding-left: 1.5rem; }
+.live-demo li + li { margin-top: .8rem; }
+.live-demo li::marker { color: var(--guide-accent); font-weight: 700; }
+.live-demo figcaption { margin-top: .5rem; }
+.live-demo .live-icon {
+  display: inline-block;
+  vertical-align: middle;
+  padding: 2px;
+  border-radius: 5px;
+  background: white;
+}
+
+#sales-table {
+  inset: 0;
+  margin: auto;
+  width: min(94vw, 68rem);
+  max-height: 95dvh;
+  padding: clamp(.8rem, 3vw, 2rem);
+  border: 1px solid var(--guide-line);
+  border-radius: 12px;
+  background: var(--guide-paper);
+  color: var(--guide-ink);
+  text-align: center;
+}
+
+#sales-table::backdrop { background: rgb(20 14 18 / 80%); }
+#sales-table table { font-size: clamp(1rem, min(4.4vw, 6.2vh), 3.6rem); }
+#sales-table :is(caption, th, td) { text-align: center; white-space: nowrap; }
+
 @media (max-width: 650px) {
-  #studio-reference,
   .studio-practice,
   .studio-practice [id] {
     scroll-margin-top: 8rem;
@@ -372,6 +424,9 @@
   .studio-practice .samples {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .live-demo { display: block; }
+  .live-demo figure { max-width: 16rem; margin-inline: auto; }
 
   .studio-practice .panel > .step {
     border-inline: 0;
