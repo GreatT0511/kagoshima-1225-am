@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>THINK FIRST. ｜ 鹿児島工業高等学校 生成AI研修・午前</title>
+<link rel="stylesheet" href="style.css">
+<header id="top"><div class="wrap bar"><strong><i></i> THINK FIRST.</strong><span>鹿児島工業高等学校　生成AI研修</span></div></header>
+<main>
+<div class="hero"><div class="wrap split">
+<div><b class="label">2026.12.25　FRI　 /　 09:00 – 12:30</b>
+<h1>AIを閉じたあと、<br>生徒に何が残るか。</h1>
+<p>自分の授業を一つ選び、生徒が考え直す場面と、<br class="wide">その変化を見取る方法を一枚の授業案にまとめます。</p>
+<a class="button" href="#sheet">授業案シートを準備する　↓</a></div>
+<svg viewBox="0 0 420 320" role="img" aria-label="電流の予想値と測定値のずれを示す模式図">
+<defs><pattern id="grid" width="22" height="22" patternUnits="userSpaceOnUse"><path d="M22 0H0V22" fill="none" stroke="#a5cbdc" opacity=".26"/></pattern></defs>
+<path fill="url(#grid)" d="M22 22H396V286H22Z"/>
+<g fill="none" stroke="#9cb8cf"><path d="M44 33V264H385"/><path stroke-dasharray="5 6" d="M44 264L352 40" stroke="#ffbd61" stroke-width="3"/>
+<path d="M44 264L147 189 249 136 352 103" stroke="#6ce0c7" stroke-width="4"/></g>
+<g fill="#6ce0c7" stroke="#102d44" stroke-width="3"><circle cx="147" cy="189" r="7"/><circle cx="249" cy="136" r="7"/><circle cx="352" cy="103" r="7"/></g>
+<g stroke="#ffbd61" fill="none"><circle cx="352" cy="40" r="6"/><path d="M366 40h9v63h-9" stroke-width="2"/></g>
+<g font-size="15" fill="#c3d5e7"><text x="55" y="53">電流</text><text x="340" y="287">電圧</text><text x="275" y="40" fill="#ffbd61">予想</text><text x="300" y="143" fill="#6ce0c7">測定値</text></g></svg>
+</div></div>
+<nav><div class="wrap"><a href="#learn">01　偽りの習熟</a><a href="#design">02　授業設計</a><a href="#observe">03　見取り</a><a href="#review">04　再設計</a></div></nav>
+<div class="wrap body">
+<aside id="sheet"><div><b class="label">準備　／　Google スプレッドシート</b>
+<h2>授業案シートを手元に用意する</h2>
+<p>前半で授業の流れを作り、後半は同じシートに見取りと次の一手を加えます。</p></div>
+<div id="tools">
+<button data-copy="form">記入欄をコピー</button> <a href="https://sheets.new/" target="_blank" rel="noopener">空のシートを開く ↗</a>
+<small>記入欄をコピーし、新規シートの A1 に貼り付けてください。列幅は必要に応じて広げます。</small>
+<details><summary>記入欄を表示・手動コピー</summary><pre id="form">項目	記入欄
+学年・教科・単元
+本時の目的
+AIなしでできるようにしたいこと
+AIに任せること・任せないこと
+AIAS（1〜5）
+SLOW AIで重視する場面
+指導過程	生徒の活動	問い・支援・AIの使い方	何をどう見取るか
+導入
+展開
+まとめ
+次の一手
+協議後の修正	</pre></details></div></aside>
+<section id="learn"><div class="time">09:00 – 09:40</div><article>
+<h2>01　「できた」と「身についた」</h2>
+<p>生成AIの最新動向を聞きながら、最近の授業で「提出物はよくできている。本人はどこまで説明できるだろう」と感じた場面を一つ思い出してください。</p>
+<h3>練習の点数から、次の試験を予想する</h3>
+<p>トルコの高校数学で約1,000人が参加した研究では、通常型のGPTを使った群の練習得点は、使わなかった群より<strong>48%高く</strong>なりました。AIを閉じて受けた試験では、どちらが高かったでしょう。</p>
+<details><summary>予想したら、試験の結果を見る</summary>
+<p>通常型の群は、AIなしで練習した群より試験得点が<strong>17%低く</strong>なりました。教師が用意したヒントを重視する支援型では、この低下は大幅に抑えられました。数字はそれぞれ対照群との相対差です。</p>
+<p>成果物の質が本人の理解を覆い隠す「偽りの習熟」。この実験の結果を手がかりに、答えを渡す前にどんな問いを返せるか考えます。</p></details>
+<small>出典　<a href="https://www.oecd.org/en/publications/2026/01/oecd-digital-education-outlook-2026_940e0dd8/full-report.html">OECD Digital Education Outlook 2026</a> ／ <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12232635/">Bastani ほか（2025）原著</a></small>
+<h3>実習例　電圧が3倍なら、電流は？</h3>
+<p>Aだけを見て、比例すると仮定したときの6.0 Vの電流を予想します。ペアで計算の根拠を伝え合いましょう。</p>
+<blockquote>A　 2.0 V　／　0.18 A　（架空の測定記録）</blockquote>
+<details><summary>B・Cの測定記録とAIの回答例を開く</summary>
+<p>B　4.0 V ／ 0.34 A　　C　6.0 V ／ 0.49 A</p>
+<p>架空のAI回答「電圧が3倍なら電流も3倍なので、Cは0.54 Aになる。完全に比例している。」</p>
+<p>予想と記録の差は何Aですか。差の原因までこの表から言えますか。次に何を確かめますか。</p></details>
+</article></section>
+<section id="design"><div class="time">09:40 – 10:45</div><article>
+<h2>02　生徒が考え直す場面をつくる</h2>
+<p><strong>9:40–10:05　個人で設計</strong>　実習、検定、レポートなどから一場面を選びます。まず「AIなしで何ができればよいか」を目標欄に書きます。</p>
+<h3>SLOW AIで問いを組み立てる</h3>
+<dl><dt>S　Set</dt><dd>まず予想する。AIに聞く前に、どんな理由を残す？</dd>
+<dt>L　Linger</dt><dd>ずれに留まる。回答と記録のどこが合わない？</dd>
+<dt>O　Own</dt><dd>判断を引き受ける。どの主張を採用し、何を保留する？</dd>
+<dt>W　Weave</dt><dd>世界と編む。別の実習や身近な事例とどう結び直す？</dd></dl>
+<h3>AI Assessment Scaleで利用範囲を決める</h3>
+<p>場面に合う番号を選び、AIに任せることと生徒自身が説明することをシートに書きます。</p>
+<label for="scale">AIASの選択例　</label><select id="scale"><option>1　AIなし</option><option>2　計画</option><option selected>3　協働</option><option>4　全面活用</option><option>5　探究</option></select>
+<blockquote id="example" aria-live="polite">自分の考察をAIに点検させ、元の記録と照らして修正理由を説明する。</blockquote>
+<small><a href="https://aiassessmentscale.com/faqs/">AIAS公式の5段階</a>に沿った研修用の例です。シートの選択欄にはご自身で転記してください。</small>
+<p><strong>10:05–10:15　休憩</strong></p>
+<p><strong>10:15–10:45　同じ教科で協議</strong>　導入・展開・まとめを見せ合い、「どこでAIを閉じる？」「代わりにペアで問い返すなら？」を話します。講師のフィードバックを受け、一か所直しましょう。</p>
+<a href="#sheet">↑ 授業案シートへ</a></article></section>
+<section id="observe"><div class="time">10:45 – 11:25</div><article>
+<h2>03　生徒の変化をどう見取るか</h2>
+<p>まず自分で下の記録を読み、次に何を聞くか決めます。次に学校で利用できる生成AIで試し、問い返しを比べます。研修では架空の記録だけを使い、実在の生徒の写真・氏名・作品は入力しません。</p>
+<h3>振り返りの前後を比べる</h3>
+<div class="prompt" id="reflection">架空の生徒の記録です。目標は、予想と測定値を区別し、根拠を挙げて説明することです。
+生徒A　前「3倍になる」→ 後「0.54 Aのはずが0.49 A。原因はまだ分からない」
+生徒B　前「たぶん増える」→ 後「AIが比例すると言ったので比例する」
+一人ずつ、①記述から確認できる変化と引用、②まだ分からないこと、③次に本人に聞く問いを一つ、に分けてください。理解度の決めつけや採点はしません。</div>
+<button data-copy="reflection">振り返りと問いをコピー</button>
+<details><summary>写真から見取る場合も試す</summary>
+<p>白紙に「予想 0.54 A」「測定 0.49 A」と書き、差を丸で囲みます。紙だけを撮影し、画像入力が許可された環境で添付します。画像が使えない場合は紙を隣の先生に見せます。</p>
+<div class="prompt" id="photo">写真の中で読める文字・数値・印と、そこから推測したことを分けてください。読めない部分は補わず、本人が予想と測定を区別できているか確かめる問いを一つ提案してください。</div><button data-copy="photo">写真用の問いをコピー</button></details>
+<details><summary>講師と検討する指導例・通信できないとき</summary>
+<p>Aには「差の原因を絞るには何を追加で測る？」、Bには「0.54と0.49はそれぞれどこから来た？」と返します。Bが区別に迷ったら予想と記録を二列に分けます。最後に別のデータで、AIなしでも説明できるか確かめます。</p></details>
+<p>AIの解釈を元の記録と照合します。記録にない推測を取り除き、教師が採用する問いとその理由を共有します。</p>
+<strong>11:25–11:35　休憩</strong>
+</article></section>
+<section id="review"><div class="time">11:35 – 12:30</div><article>
+<h2>04　見取りを授業案に戻す</h2>
+<h3>11:35　同じ教科で相互レビュー</h3>
+<p>最初の授業案を開き、3〜4人で一人ずつ紹介します。「何をどう見取るか」の欄に、いつ、何を、何と比べるかを書きます。聞き手は「その記録で、生徒自身の判断が分かる？」と問い返します。</p>
+<h3>12:05　修正して共有</h3>
+<p>「次の一手」に、生徒の反応に応じた支援を二通り書きます。「協議後の修正」に、助言を受けて変えた点と理由を残します。</p>
+<blockquote>例　まとめで予想と測定を区別できたら、次の測定条件を問う。混同していたら、二つの数値に見出しを付け直してもらう。</blockquote>
+<h3>12:25　振り返り</h3><p>「次の授業で私は＿＿と問い、＿＿という生徒の姿から変化を確かめます」。隣の先生に伝えましょう。</p>
+<small>学校の利用条件に従い、実習の安全や評価に関わる判断は教師が行います。AIが使えない場合はペアで同じ問いを試してください。</small></article></section>
+</div></main>
+<footer><div class="wrap bar"><a href="#top">↑ ページ上部へ</a><a href="https://sites.google.com/schoolagent.jp/kagoshima-tech/">研修サイト ↗</a><a href="https://yamashu00.github.io/kagoshima-1225-workshop/">午後のワーク ↗</a></div></footer>
+<script>
+const scale=document.querySelector('#scale');
+const examples=['AIを閉じて、新しい測定表から判断した理由を自分で書く。','AIと比較の観点を洗い出し、分析と考察は自力で行う。',document.querySelector('#example').textContent,'分析から報告書の作成までAIを利用し、結論を採用した根拠と検証方法を示す。','AIと新しい可視化の方法を試し、見え方が判断に与える影響を探る。'];
+scale.onchange=()=>document.querySelector('#example').textContent=examples[scale.selectedIndex];
+document.querySelectorAll('[data-copy]').forEach(button=>button.onclick=async()=>{
+ const source=document.getElementById(button.dataset.copy);
+ const label=button.textContent;
+ button.disabled=true;
+ try{await navigator.clipboard.writeText(source.textContent);button.textContent='コピーしました ✓'}
+ catch{if(source.closest('details'))source.closest('details').open=true;
+ const range=document.createRange();range.selectNodeContents(source);
+ getSelection().removeAllRanges();getSelection().addRange(range);button.textContent='選択部分を手動でコピーしてください'}
+ setTimeout(()=>{button.disabled=false;button.textContent=label},3000)
+});
+</script>
+</html>
