@@ -107,7 +107,6 @@
   font-weight: 700;
 }
 
-.studio-practice .practice-schedule,
 .studio-practice .prep,
 .studio-practice .takeaway {
   margin-block: 1rem;
@@ -121,45 +120,8 @@
   background: var(--guide-soft);
 }
 
-.studio-practice .schedule {
-  margin-block: .75rem;
-  border-top: 2px solid var(--guide-accent);
-  padding: 0;
-  list-style: none;
-}
-
-.studio-practice .schedule li {
-  display: grid;
-  grid-template-columns: 7.65rem minmax(0, 1fr);
-  align-items: baseline;
-  gap: 1.4rem;
-  border-bottom: 1px solid var(--guide-line);
-  padding: .9rem .5rem;
-}
-
-.studio-practice .schedule p {
-  margin-block: .3rem 0;
-}
-
-.studio-practice .time {
-  color: var(--guide-accent);
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
-}
-
-.studio-practice .time small {
-  display: block;
-  font-weight: 400;
-}
-
-.studio-practice .schedule p,
-.studio-practice .time small,
 .studio-practice .breadcrumb {
   color: var(--guide-muted);
-}
-
-.studio-practice .schedule .pause {
-  background: var(--guide-soft);
 }
 
 .studio-practice .article-body,
@@ -351,19 +313,35 @@
 
 .studio-practice .status:not(:empty) { padding: .6rem 1rem; }
 
-#gemini { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
-#gemini .sample { padding: clamp(1rem, 2.3vw, 1.5rem); }
-#gemini .sample details { margin-bottom: 0; }
-#gemini .guide-note { font-size: .92rem; color: var(--guide-muted); }
+#materials .page-hero-content { max-width: 920px; margin-inline: auto; }
+#gemini { scroll-margin-top: 13rem; }
+#resources { scroll-margin-top: 6rem; margin-block: 1.5rem .7rem; font-size: 1.15rem; }
+.update-list a {
+  display: grid;
+  grid-template-columns: 12rem minmax(0, 1fr) 1.25rem;
+  align-items: center;
+  gap: 1.25rem;
+  padding: .9rem 0;
+  border-block-end: 1px solid var(--border-color);
+  line-height: 1.7;
+}
+.update-list strong { color: var(--brand-primary); font-size: 1.12rem; }
+.update-list a::after { content: "↓"; color: var(--brand-primary); font-size: 1.3rem; }
+.update-list a:is(:hover, :focus-visible) strong { text-decoration: underline; text-underline-offset: .2em; }
 
-#gemini .prompt-box {
+#gemini-practice { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+#gemini-practice .sample { padding: clamp(1rem, 2.3vw, 1.5rem); }
+#gemini-practice .sample details { margin-bottom: 0; }
+#gemini-practice .guide-note { font-size: .92rem; color: var(--guide-muted); }
+
+#gemini-practice .prompt-box {
   display: block;
   width: 100%;
   text-align: left;
   margin-top: .7rem;
 }
 
-#gemini .prompt-box-title {
+#gemini-practice .prompt-box-title {
   display: block;
   color: var(--guide-accent);
   margin-bottom: .35rem;
@@ -415,11 +393,10 @@
     margin-inline: -.75rem;
   }
 
-  .studio-practice .schedule li {
-    grid-template-columns: 4.8rem minmax(0, 1fr);
-    gap: .6rem;
-    padding-inline: .2rem;
-  }
+  #materials { padding-inline: 0; }
+  .update-list a { grid-template-columns: 1fr auto; gap: .25rem; padding: .7rem 0; }
+  .update-list span { grid-column: 1 / -1; }
+  .update-list a::after { grid-column: 2; grid-row: 1; }
 
   .studio-practice .samples {
     grid-template-columns: minmax(0, 1fr);
