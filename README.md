@@ -1,0 +1,1 @@
+# kagoshima-1225-am
